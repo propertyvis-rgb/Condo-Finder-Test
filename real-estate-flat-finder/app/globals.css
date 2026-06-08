@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --available: #63ad5a;
+  --reserved: #d6a24a;
+  --sold: #a4abb0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #eef3f4;
+  color: #20232a;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.finder-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(32, 35, 42, 0.32) transparent;
+}
+
+.finder-scrollbar::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.finder-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(32, 35, 42, 0.28);
+  border-radius: 999px;
+}
+
+.hotspot-shape {
+  clip-path: polygon(9% 0, 92% 4%, 100% 88%, 7% 100%);
+}
+
+.intro-map-grid {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.42) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.42) 1px, transparent 1px);
+  background-size: 72px 72px;
+}
